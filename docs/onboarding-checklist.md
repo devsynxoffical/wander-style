@@ -4,10 +4,10 @@
 - [x] WP admin login received
 - [x] FTP login received
 - [ ] WP Application Password created for API work (Users > Profile > Application Passwords)
-- [ ] Google Search Console access (owner or full user)
+- [x] Google Search Console access (full user, bound in OpenSEO)
 - [ ] GA4 access (editor) and confirm key events / conversions
 - [ ] Bing Webmaster Tools (import from GSC)
-- [ ] GSC and GA4 linked to the OpenSEO project
+- [ ] GA4 linked to the OpenSEO project (GSC done)
 - [ ] Hosting panel access (backups, PHP version, caching), if available
 
 ## Baseline (save numbers in reports/baseline.md)
