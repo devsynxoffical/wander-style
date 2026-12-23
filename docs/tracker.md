@@ -15,3 +15,5 @@
 | 2026-12-23 | Schema | Organization: name, logo, Instagram | Yoast site representation | Entity clarity |
 | 2026-12-23 | GEO | llms.txt regenerated | /llms.txt | AI summary accuracy |
 | 2026-12-23 | Index | /store.uk.co/ (empty, 404) set to draft | page 1421 | Clean sitemap |
+| 2026-12-23 | Content | Texas Roadhouse post: menu-with-prices table, Early Dine section with quick answer, 2 FAQs; new SEO title | post 2176, scripts/publish_tr_dunelm.py | Target "texas roadhouse menu with prices" (90.5k US), "early dine" (27.1k) |
+| 2026-12-23 | Content | New post: Dunelm Sale Dates 2027 (676 words, calendar table, FAQs, 3 links to Dunelm store) | post 2248, content/dunelm-sale-dates.html | Target "dunelm sale" (60.5k UK) |
