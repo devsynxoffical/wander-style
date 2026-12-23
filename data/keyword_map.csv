@@ -1,1 +1,64 @@
-keyword,volume,kd,intent,cluster,target_url,status,priority,notes
+keyword,market,monthly_volume,kd,intent,target_url,action
+nobl luggage,US,110000,3,transactional,/coupon-store/nobl-travel/,Expand NOBL store + new NOBL Travel review
+texas roadhouse menu with prices,US,90500,26,informational,/texas-roadhouse-family-meals/,"Add full menu with prices section, Early Dine section"
+dunelm sale,UK,60500,20,commercial,/coupon-store/dunelm/,"Expand coupon store + new ""Dunelm sale dates"" post"
+texas roadhouse family meal,US,60500,7,informational,/texas-roadhouse-family-meals/,"Add full menu with prices section, Early Dine section"
+texas roadhouse family meals,US,60500,7,informational,/texas-roadhouse-family-meals/,"Add full menu with prices section, Early Dine section"
+dunelm discount code,UK,40500,0,commercial,/coupon-store/dunelm/,"Expand coupon store + new ""Dunelm sale dates"" post"
+dunelm voucher code,UK,40500,0,commercial,/coupon-store/dunelm/,"Expand coupon store + new ""Dunelm sale dates"" post"
+panda express menu with prices,US,27100,6,informational,/panda-express-menu-guide/,Add prices table and family meal section
+texas roadhouse early dine,US,27100,2,navigational,/texas-roadhouse-family-meals/,"Add full menu with prices section, Early Dine section"
+burberry outlet,UK,22200,4,navigational,NEW post,Evaluate
+nike discount code,UK,22200,6,commercial,/nike-black-friday-sale/,Add Nike coupon store; refresh Black Friday post
+gymshark discount code,UK,18100,0,commercial,NEW coupon store,"Create Gymshark coupon store, link from Gymshark vs Lululemon"
+panda express family meal,US,18100,4,navigational,/panda-express-menu-guide/,Add prices table and family meal section
+nobl travel,US,9900,16,navigational,/coupon-store/nobl-travel/,Expand NOBL store + new NOBL Travel review
+soft glam makeup,US,9900,0,transactional,NEW post,Evaluate
+voucher codes uk,UK,6600,45,commercial,NEW post,Evaluate
+hoka vs brooks,US,6600,0,informational,/hoka-vs-brooks-comfort-cushioning-durability-price-compared-2026/,"Rewrite, add comparison table, standing-all-day section"
+nike black friday,US,6600,0,transactional,/nike-black-friday-sale/,Add Nike coupon store; refresh Black Friday post
+nike black friday sale,US,6600,0,commercial,/nike-black-friday-sale/,Add Nike coupon store; refresh Black Friday post
+mandm direct returns,UK,5400,0,navigational,/coupon-store/mandmdirect/,Expand store; new returns guide
+on the beach discount code,UK,5400,0,commercial,/on-the-beach-holidays-cheap-beach-breaks/,Add On the Beach coupon store
+huckberry coupon,US,5400,0,commercial,NEW coupon store,"Create Huckberry coupon store, link from Huckberry posts"
+huckberry promo code,US,5400,1,commercial,NEW coupon store,"Create Huckberry coupon store, link from Huckberry posts"
+jet2holidays discount code,UK,4400,0,commercial,NEW coupon store,Create Jet2holidays coupon store
+mandmdirect discount code,UK,3600,0,commercial,/coupon-store/mandmdirect/,Expand store; new returns guide
+lululemon vs alo,US,3600,0,commercial,NEW post,Lululemon vs Alo comparison
+mandm direct discount code,UK,2900,0,commercial,/coupon-store/mandmdirect/,Expand store; new returns guide
+nike black friday,UK,2900,0,transactional,/nike-black-friday-sale/,Add Nike coupon store; refresh Black Friday post
+loop earplugs discount code,US,2900,11,commercial,/coupon-store/loop-earplugs/,"Expand store, earplugs for small ears post"
+best running shoes for beginners,UK,2400,3,commercial,NEW post,Evaluate
+soft glam makeup,UK,2400,0,transactional,NEW post,Evaluate
+paulas choice discount code,US,2400,0,commercial,/coupon-store/paulas-choice/,Expand store + best products post
+i love wallpaper discount code,UK,1900,0,commercial,/coupon-store/i-love-wallpaper/,Expand store
+loveholidays discount code,UK,1900,0,commercial,NEW coupon store,Create loveholidays coupon store
+panda express menu,UK,1900,0,navigational,/panda-express-menu-guide/,Add prices table and family meal section
+best carry on luggage,UK,1600,26,informational,NEW post,Evaluate
+loop earplugs discount code,UK,1600,0,commercial,/coupon-store/loop-earplugs/,"Expand store, earplugs for small ears post"
+nobl luggage,UK,1600,11,transactional,/coupon-store/nobl-travel/,Expand NOBL store + new NOBL Travel review
+best watches under 200,US,1600,0,commercial,NEW post,Evaluate
+hostelworld discount code,UK,1000,0,commercial,/hostelworld-review/,Add discount code section / store
+best watches for men under 200,US,1000,0,commercial,NEW post,Evaluate
+earplugs for small ears,US,880,0,transactional,/coupon-store/loop-earplugs/,New post
+capsule wardrobe men,UK,590,25,transactional,NEW post,Evaluate
+best gifts for dog owners,US,590,0,commercial,NEW post,Evaluate
+best mens casual jackets,US,590,0,commercial,NEW post,Evaluate
+is on the beach legit,UK,480,0,informational,/on-the-beach-holidays-cheap-beach-breaks/,Add On the Beach coupon store
+best watches under 200,UK,390,0,commercial,NEW post,Evaluate
+is huckberry legit,US,390,12,informational,NEW coupon store,"Create Huckberry coupon store, link from Huckberry posts"
+earplugs for small ears,UK,320,0,transactional,/coupon-store/loop-earplugs/,New post
+is mandm direct legit,UK,320,7,informational,/coupon-store/mandmdirect/,Expand store; new returns guide
+mandm direct sale,UK,320,0,navigational,/coupon-store/mandmdirect/,Expand store; new returns guide
+celebrity street style,US,320,11,informational,NEW post,Evaluate
+summit racing reviews,US,260,0,informational,NEW post,Evaluate
+gymshark vs lululemon,US,210,0,commercial,NEW coupon store,"Create Gymshark coupon store, link from Gymshark vs Lululemon"
+yesoul discount code,US,210,0,commercial,NEW post,Evaluate
+hoka vs brooks,UK,170,2,informational,/hoka-vs-brooks-comfort-cushioning-durability-price-compared-2026/,"Rewrite, add comparison table, standing-all-day section"
+lululemon vs alo,UK,170,0,commercial,NEW post,Lululemon vs Alo comparison
+hoka vs brooks for standing all day,US,170,0,commercial,/hoka-vs-brooks-comfort-cushioning-durability-price-compared-2026/,"Rewrite, add comparison table, standing-all-day section"
+huckberry discount code,UK,140,0,commercial,NEW coupon store,"Create Huckberry coupon store, link from Huckberry posts"
+is dunelm good quality,UK,140,0,informational,/coupon-store/dunelm/,"Expand coupon store + new ""Dunelm sale dates"" post"
+nobl vs samsonite,US,140,9,commercial,/coupon-store/nobl-travel/,Expand NOBL store + new NOBL Travel review
+burberry discount code,UK,110,0,commercial,NEW post,Evaluate
+hostelworld review,US,110,13,informational,/hostelworld-review/,Add discount code section / store
