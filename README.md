@@ -30,3 +30,11 @@ python scripts/crawl_audit.py
 python scripts/wp_inventory.py
 python scripts/ftp_backup.py            # lists FTP root
 ```
+
+## Running in the Claude cloud environment
+
+The WordPress application password is stored as a network secret for wanderandstyles.com and injected by the proxy. Scripts still need the variables set, so use placeholders:
+
+```bash
+WP_USER=proxy-injected WP_APP_PASSWORD=proxy-injected python3 scripts/wp_inventory.py
+```
