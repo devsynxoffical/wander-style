@@ -17,3 +17,7 @@
 | 2026-12-23 | Index | /store.uk.co/ (empty, 404) set to draft | page 1421 | Clean sitemap |
 | 2026-12-23 | Content | Texas Roadhouse post: menu-with-prices table, Early Dine section with quick answer, 2 FAQs; new SEO title | post 2176, scripts/publish_tr_dunelm.py | Target "texas roadhouse menu with prices" (90.5k US), "early dine" (27.1k) |
 | 2026-12-23 | Content | New post: Dunelm Sale Dates 2027 (676 words, calendar table, FAQs, 3 links to Dunelm store) | post 2248, content/dunelm-sale-dates.html | Target "dunelm sale" (60.5k UK) |
+| 2026-12-24 | Content | Panda Express post: in-store vs delivery price table, Family Meal section with quick answer, FAQ, new SEO title | post 2184, scripts/update_panda.py | "panda express menu with prices" (27.1k), "family meal" (18.1k) |
+| 2026-12-24 | Content | New post: NOBL Luggage Review (850 words, specs from nobltravel.com, pricing, warranty, FAQs) | post 2253, content/nobl-luggage-review.html | "nobl luggage" (110k US), "nobl travel" (9.9k) |
+| 2026-12-24 | Content | NOBL vs Samsonite: accurate NOBL warranty/returns line + link to review | post 359 | Accuracy, internal links |
+| 2026-12-24 | Process | Daily runbook and backlog | docs/daily-runbook.md | Daily execution |
