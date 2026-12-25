@@ -25,8 +25,8 @@ Run once a day. Each run: check data, do the next 2 to 3 backlog items, log, com
 | 3 | Is Huckberry legit? review + how to get a Huckberry promo code | huckberry promo code (5.4k US), is huckberry legit (390) | New post |
 | 4 | MandM Direct returns explained | mandm direct returns (5.4k UK) | New post |
 | 5 | Soft glam makeup step-by-step | soft glam makeup (9.9k US) | New post |
-| 6 | Best watches under $200 | best watches under 200 (1.6k US) | New post |
-| 7 | Earplugs for small ears (link Loop store) | earplugs for small ears (880 US) | New post |
+| 6 | Update existing /best-watches-for-men-under-200-a-buying-guide/ (pos 35): answer box, table, FAQs | best watches under 200 (1.6k US) | Update |
+| 7 | Update existing /best-earplugs-for-small-ears-complete-buying-guide-2026/ (pos 27), link Loop store | earplugs for small ears (880 US) | Update |
 | 8 | On the Beach post: "Is On the Beach legit?" section + FAQs | is on the beach legit (480 UK) | Update |
 | 9 | Gymshark vs Lululemon: add answer box, table, FAQs | gymshark vs lululemon (210 US) | Update |
 | 10 | Answer box + FAQs on remaining review and comparison posts, 2 per day | various | Update |
