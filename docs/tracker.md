@@ -21,3 +21,6 @@
 | 2026-12-24 | Content | New post: NOBL Luggage Review (850 words, specs from nobltravel.com, pricing, warranty, FAQs) | post 2253, content/nobl-luggage-review.html | "nobl luggage" (110k US), "nobl travel" (9.9k) |
 | 2026-12-24 | Content | NOBL vs Samsonite: accurate NOBL warranty/returns line + link to review | post 359 | Accuracy, internal links |
 | 2026-12-24 | Process | Daily runbook and backlog | docs/daily-runbook.md | Daily execution |
+| 2026-12-25 | GSC | Daily pull: last 7 days 11 clicks / 2,309 imp (CTR 0.48%) vs prev 7: 23 / 1,944 (1.18%) | data/gsc/2026-12-25.json | Monitoring |
+| 2026-12-25 | Content | Jackets post: casual-jackets answer box, occasion table, 4 FAQs, title "Best Casual Jackets for Men: 7 Classic Styles" | post 332, scripts/daily_2026_12_25.py | "best men's casual jackets" pos 10.9 |
+| 2026-12-25 | Content | Hoka vs Brooks: heading hierarchy fixed, emoji lists to real lists, "standing all day" section with answer box, model price table, softened durability claim, new title | post 382 | "hoka vs brooks" (6.6k US) |

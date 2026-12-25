@@ -19,7 +19,8 @@ Run once a day. Each run: check data, do the next 2 to 3 backlog items, log, com
 ## 3. Backlog (top first; remove an item when done)
 | # | Task | Target keyword (volume) | Type |
 |---|---|---|---|
-| 1 | Hoka vs Brooks: rewrite intro, add comparison table, "for standing all day" section, FAQs | hoka vs brooks (6.6k US) | Update |
+| 0a | Nike Black Friday post (743 imp, CTR 0.1%): turn into evergreen "Nike sale dates and discount codes" with answers to the "is the Nike X worth buying" queries | nike discount code (22.2k UK), nike sale | Update |
+| 0b | MandM review: ranks 6 for "mandmdirect" (91 imp, 0 clicks). If CTR still 0 by 2027-01-01, test a new title | mandmdirect | Watch |
 | 2 | Lululemon vs Alo comparison | lululemon vs alo (3.6k US) | New post |
 | 3 | Is Huckberry legit? review + how to get a Huckberry promo code | huckberry promo code (5.4k US), is huckberry legit (390) | New post |
 | 4 | MandM Direct returns explained | mandm direct returns (5.4k UK) | New post |
