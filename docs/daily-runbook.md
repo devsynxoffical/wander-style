@@ -2,6 +2,18 @@
 
 Run once a day. Each run: check data, do the next 2 to 3 backlog items, log, commit, report.
 
+## Target: 2,000 impressions per day (client goal, set 2026-12-25)
+
+Baseline: about 350/day (week of Dec 16-22, 2026). Milestones: 700/day by 2027-01-31, 1,200/day by 2027-02-28, 2,000/day by 2027-03-31.
+Every daily run reports the last 7-day daily average against 2,000 in the tracker.
+
+Levers, in priority order:
+1. Lift page-2 pages to page 1 (Nike 18.7, MandM review 14.7, jackets 16.1, Gymshark 11.3, Texas Roadhouse 10.5): expand the content to match top-ranking pages, fix titles, add internal links from 3+ related posts.
+2. Publish 3 new posts per week on proven-demand topics the site already wins: restaurant menus and family meals (Olive Garden, Chili's, Outback, LongHorn), retailer sale calendars (Nike, Next, Zara, UGG, North Face), "is X legit" reviews (Shein, Temu), luggage and carry-on size guides.
+3. Seasonal pages 4-6 weeks ahead: Valentine's Day gifts and outfits (publish by Jan 5), Presidents Day sales (by Jan 20), spring fashion trends 2027 (by Feb 1), Easter and spring break travel (by Feb 15).
+4. UK coupon stores (MandM, Dunelm, Paula's Choice) sit at positions 40-70: manual refresh in WP (Hawk Coupons is not editable via REST).
+5. Every new post: quick answer box, FAQ, table, AI image section, 3+ internal links, Yoast title under 60 chars, IndexNow ping.
+
 ## 1. Check (every day)
 1. Search Console via OpenSEO (`get_search_console_performance`, site `sc-domain:wanderandstyles.com`), last 7 days vs previous 7, by page and query. Save to `data/gsc/YYYY-MM-DD.json`.
 2. Note: new queries with 20+ impressions, pages that dropped 3+ positions, pages at position 8 to 20 (striking distance), CTR under 1% with 200+ impressions.
