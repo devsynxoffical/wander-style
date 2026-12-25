@@ -133,5 +133,34 @@ def main():
         r = s.post(f"{b}/wp-json/wp/v2/posts/{pid}", json={"content": raw}, timeout=60)
         print(pid, "saved", r.status_code)
 
+
+# ---- AI image mode (Porter Metrics creative.generate; see data/image_plan_ai.json + data/image_urls_ai.json) ----
+def apply_ai(plan_path, urls_path, only=None):
+    """Upload generated images and place them. Each plan item already placed is recorded in
+    data/image_placed_ai.json so reruns skip it."""
+    plan = json.load(open(plan_path)); urls = json.load(open(urls_path))
+    placed_path = os.path.join(ROOT, "data", "image_placed_ai.json")
+    placed = json.load(open(placed_path)) if os.path.exists(placed_path) else {}
+    s, b = wp_session()
+    for it in plan:
+        k = str(it["i"])
+        if k not in urls or k in placed or (only and it["post_id"] not in only): continue
+        pid = it["post_id"]
+        data, (w, h) = fetch_jpeg(urls[k])
+        mid, url = upload(s, b, data, f'{slug(it["alt"])}.jpg', it["alt"], "", it["alt"])
+        if it["after_heading"] == "FEATURED":
+            r = s.post(f"{b}/wp-json/wp/v2/posts/{pid}", json={"featured_media": mid}, timeout=60)
+            print(pid, "featured", mid, r.status_code)
+        else:
+            raw = s.get(f"{b}/wp-json/wp/v2/posts/{pid}", params={"context": "edit"}).json()["content"]["raw"]
+            blk = (image_block if "<!-- wp:" in raw else classic_image)(mid, url, it["alt"], it["alt"], w, h)
+            raw = insert_after_heading(raw, it["after_heading"], blk)
+            r = s.post(f"{b}/wp-json/wp/v2/posts/{pid}", json={"content": raw}, timeout=60)
+            print(pid, "image", mid, "after", it["after_heading"][:40], r.status_code)
+        placed[k] = mid; json.dump(placed, open(placed_path, "w"), indent=0)
+
 if __name__ == "__main__":
-    main()
+    if sys.argv[1] == "apply_ai":
+        apply_ai(os.path.join(ROOT, "data", "image_plan_ai.json"), os.path.join(ROOT, "data", "image_urls_ai.json"))
+    else:
+        main()
