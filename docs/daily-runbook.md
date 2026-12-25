@@ -24,7 +24,6 @@ Run once a day. Each run: check data, do the next 2 to 3 backlog items, log, com
 | 3 | Is Huckberry legit? review + how to get a Huckberry promo code | huckberry promo code (5.4k US), is huckberry legit (390) | New post |
 | 4 | MandM Direct returns explained | mandm direct returns (5.4k UK) | New post |
 | 5 | Soft glam makeup step-by-step | soft glam makeup (9.9k US) | New post |
-| 6 | Update existing /best-watches-for-men-under-200-a-buying-guide/ (pos 35): answer box, table, FAQs | best watches under 200 (1.6k US) | Update |
 | 7 | Update existing /best-earplugs-for-small-ears-complete-buying-guide-2026/ (pos 27), link Loop store | earplugs for small ears (880 US) | Update |
 | 8 | On the Beach post: "Is On the Beach legit?" section + FAQs | is on the beach legit (480 UK) | Update |
 | 9 | Gymshark vs Lululemon: add answer box, table, FAQs | gymshark vs lululemon (210 US) | Update |
@@ -42,4 +41,5 @@ Run once a day. Each run: check data, do the next 2 to 3 backlog items, log, com
 - Create coupon stores: Gymshark, Nike, Huckberry, Jet2holidays, loveholidays, On the Beach.
 - Dunelm store: link to /dunelm-sale-dates/ and fix "About Dunelm" grammar. NOBL store: link to /nobl-luggage-review/.
 - Featured images for /dunelm-sale-dates/ and /nobl-luggage-review/.
+- MandM Direct coupon store (/coupon-store/mandmdirect/): clicks fell 14 to 4 and position 31 to 38 (4-13 Dec vs 15-24 Dec). Remove expired codes, add current ones, add 150+ words (delivery, returns, student discount) and link to the MandM review. Same for the Paula's Choice store (124 imp, position 59).
 - Earlier list: MetForm noindex, Facebook link, category H1, Elementor add-ons, Delay JS test, Hostinger CDN, GA4, Bing Webmaster Tools.
