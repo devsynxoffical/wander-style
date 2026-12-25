@@ -12,7 +12,8 @@ Run once a day. Each run: check data, do the next 2 to 3 backlog items, log, com
 - Facts (prices, dates, specs, policies) come from the official source where reachable, otherwise give ranges and say "typically". Never claim hands-on testing.
 - Titles max 60 characters, descriptions 120 to 160.
 - Every new post: quick-answer box, question H2s, a table where useful, FAQs, 2+ internal links (to its coupon store and a related post), Yoast title and description, one H1.
-- Images (client rule, 2026-12-25): every new or updated post and page gets a featured image (1200x630 or larger) and an in-content image section: one image after the intro or quick answer and one per 300-400 words, placed under a section heading, full content width, with descriptive alt text and a short caption. Use licensed stock only (Pexels via `scripts/add_images.py`), never brand or product photos copied from other sites, and never AI images of real products in reviews.
+- Images (client rule, 2026-12-25): every new or updated post and page gets a featured image (1200x630 or larger) and an in-content image section: one image after the intro or quick answer and one per 300-400 words, placed under a section heading, full content width, with descriptive alt text and a short caption. Source: AI images from Porter Metrics (creative.generate, profile image.text, 16:9, about $0.07 each; never Higgsfield). Prompts are generic scenes only (no real people, no logos, no branded products) and live in `data/image_plan_ai.json` (built by `scripts/image_plan_ai.py`). Record each finished asset_url with `scripts/save_url.py IDX=URL`, then run `python3 scripts/add_images.py apply_ai` to upload, add alt text and place them (placed items are tracked in `data/image_placed_ai.json`). Generate one image per call: parallel calls crash the session. Never copy brand or product photos from other sites.
+- Image backlog: each daily run, generate and place the next 15 pending items in `data/image_plan_ai.json` until all are placed.
 - Check new or changed pages on mobile (390 px screenshot), fix layout problems.
 - Log every change in `docs/tracker.md`, commit and push to `claude/inspiring-mccarthy-7ytspm`.
 - Coupon store pages (`hawk_store`) cannot be edited through the API: add those tasks to the manual list in the report.
@@ -41,6 +42,5 @@ Run once a day. Each run: check data, do the next 2 to 3 backlog items, log, com
 - Upload IndexNow key file `a06e417a5a4f42c5b5b534cf9009e7b2.txt` (content: the same key) to the site root.
 - Create coupon stores: Gymshark, Nike, Huckberry, Jet2holidays, loveholidays, On the Beach.
 - Dunelm store: link to /dunelm-sale-dates/ and fix "About Dunelm" grammar. NOBL store: link to /nobl-luggage-review/.
-- Featured images for /dunelm-sale-dates/ and /nobl-luggage-review/.
 - MandM Direct coupon store (/coupon-store/mandmdirect/): clicks fell 14 to 4 and position 31 to 38 (4-13 Dec vs 15-24 Dec). Remove expired codes, add current ones, add 150+ words (delivery, returns, student discount) and link to the MandM review. Same for the Paula's Choice store (124 imp, position 59).
 - Earlier list: MetForm noindex, Facebook link, category H1, Elementor add-ons, Delay JS test, Hostinger CDN, GA4, Bing Webmaster Tools.
