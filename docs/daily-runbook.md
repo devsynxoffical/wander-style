@@ -12,6 +12,7 @@ Run once a day. Each run: check data, do the next 2 to 3 backlog items, log, com
 - Facts (prices, dates, specs, policies) come from the official source where reachable, otherwise give ranges and say "typically". Never claim hands-on testing.
 - Titles max 60 characters, descriptions 120 to 160.
 - Every new post: quick-answer box, question H2s, a table where useful, FAQs, 2+ internal links (to its coupon store and a related post), Yoast title and description, one H1.
+- Images (client rule, 2026-12-25): every new or updated post and page gets a featured image (1200x630 or larger) and an in-content image section: one image after the intro or quick answer and one per 300-400 words, placed under a section heading, full content width, with descriptive alt text and a short caption. Use licensed stock only (Pexels via `scripts/add_images.py`), never brand or product photos copied from other sites, and never AI images of real products in reviews.
 - Check new or changed pages on mobile (390 px screenshot), fix layout problems.
 - Log every change in `docs/tracker.md`, commit and push to `claude/inspiring-mccarthy-7ytspm`.
 - Coupon store pages (`hawk_store`) cannot be edited through the API: add those tasks to the manual list in the report.
