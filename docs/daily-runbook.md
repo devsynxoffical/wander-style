@@ -2,17 +2,22 @@
 
 Run once a day. Each run: check data, do the next 2 to 3 backlog items, log, commit, report.
 
-## Target: 2,000 impressions per day (client goal, set 2026-12-25)
+## Target: 2,000 impressions per day by 2027-01-16 (client goal; deadline moved up on 2026-12-26)
 
-Baseline: about 350/day (week of Dec 16-22, 2026). Milestones: 700/day by 2027-01-31, 1,200/day by 2027-02-28, 2,000/day by 2027-03-31.
+Baseline: about 350/day (Dec 17-23, 2026). Sprint milestones (7-day daily average in Search Console): 800/day by 2027-01-02, 1,400/day by 2027-01-09, 2,000/day by 2027-01-16.
 Every daily run reports the last 7-day daily average against 2,000 in the tracker.
 
-Levers, in priority order:
-1. Lift page-2 pages to page 1 (Nike 18.7, MandM review 14.7, jackets 16.1, Gymshark 11.3, Texas Roadhouse 10.5): expand the content to match top-ranking pages, fix titles, add internal links from 3+ related posts.
-2. Publish 3 new posts per week on proven-demand topics the site already wins: restaurant menus and family meals (Olive Garden, Chili's, Outback, LongHorn), retailer sale calendars (Nike, Next, Zara, UGG, North Face), "is X legit" reviews (Shein, Temu), luggage and carry-on size guides.
-3. Seasonal pages 4-6 weeks ahead: Valentine's Day gifts and outfits (publish by Jan 5), Presidents Day sales (by Jan 20), spring fashion trends 2027 (by Feb 1), Easter and spring break travel (by Feb 15).
-4. UK coupon stores (MandM, Dunelm, Paula's Choice) sit at positions 40-70: manual refresh in WP (Hawk Coupons is not editable via REST).
-5. Every new post: quick answer box, FAQ, table, AI image section, 3+ internal links, Yoast title under 60 chars, IndexNow ping.
+Sprint rules (until the target is hit):
+- Publish 3 new posts every day (about 60 in 3 weeks). New pages on low-competition, proven-demand topics are what moved Texas Roadhouse from 28 to 579 impressions a week.
+- Each new post: quick answer box, question H2s, table, FAQs, 3+ internal links (and 2 links into it from older posts), Yoast title under 60, IndexNow ping, featured image + 1 in-content image. The old-post image backlog pauses until the target is hit.
+- Every day also: one CTR or page-2 fix on an existing post using its real Search Console queries.
+
+Topic queue (work top down, skip anything already published):
+1. Restaurant menus and family meals: Olive Garden family meal, Chili's 3 for Me and family meals, Outback family meal, LongHorn Steakhouse menu prices, Cracker Barrel family meal, Applebee's family meal, Red Lobster menu prices, Golden Corral prices, Cheesecake Factory menu, Dunkin menu prices, Starbucks menu prices.
+2. Airline personal item and carry-on sizes: one guide per airline (United, American, Delta, Southwest, Spirit, Frontier, JetBlue, Alaska, Allegiant) plus a comparison hub. Facts from the airlines' own pages.
+3. Sale calendars: Nike January sale, Lululemon We Made Too Much, Zara sale dates, UGG sale, North Face sale, Next sale dates (UK), John Lewis sale (UK), M&S sale (UK), Boots offers (UK).
+4. Seasonal: Valentine's Day outfits, Valentine's dinner deals at chain restaurants, Presidents Day sales 2027, Super Bowl food deals 2027, spring break packing list, Easter brunch.
+5. "Is X legit" reviews: Shein, Temu, Cider, Halara, Quince.
 
 ## 1. Check (every day)
 1. Search Console via OpenSEO (`get_search_console_performance`, site `sc-domain:wanderandstyles.com`), last 7 days vs previous 7, by page and query. Save to `data/gsc/YYYY-MM-DD.json`.
