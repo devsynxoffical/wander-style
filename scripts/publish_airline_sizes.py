@@ -6,10 +6,12 @@ from publish_tr_dunelm import H, P, UL, TABLE, QA, BOX
 
 L = lambda u, t: f'<a href="https://wanderandstyles.com/{u}/">{t}</a>'
 SRC = lambda url, name: f'<a href="{url}" rel="nofollow noopener" target="_blank">{name}</a>'
-SLUGS = {"aa": "american-airlines-personal-item-size", "dl": "delta-personal-item-size", "b6": "jetblue-personal-item-size"}
+SLUGS = {"aa": "american-airlines-personal-item-size", "dl": "delta-personal-item-size", "b6": "jetblue-personal-item-size", "f9": "frontier-personal-item-size"}
+HUB = "personal-item-size-by-airline"
 def others(me):
-    names = {"aa": "American Airlines", "dl": "Delta", "b6": "JetBlue"}
-    return " and ".join(L(SLUGS[k], f"{names[k]} personal item size") for k in SLUGS if k != me)
+    names = {"aa": "American Airlines", "dl": "Delta", "b6": "JetBlue", "f9": "Frontier"}
+    o=[L(SLUGS[k], f"{names[k]} personal item size") for k in SLUGS if k != me]
+    return ", ".join(o[:-1]) + " and " + o[-1] + " guides, or the full " + L(HUB, "personal item size by airline") + " chart"
 
 COMMON_TIPS = UL([
   "<strong>Measure the bag packed, not empty.</strong> A soft backpack can grow 2 to 3 inches once it is full.",
@@ -51,6 +53,22 @@ def build(me):
               + QA("What size carry-on does Delta allow?", "Up to 22 x 14 x 9 inches (56 x 35 x 23 cm), with a combined total of no more than 45 linear inches, including wheels and handles.")
               + QA("Can I bring a backpack and a carry-on on Delta?", "Yes. A small backpack counts as your personal item, so you can bring it plus one carry-on bag for free.")
               + QA("Does Delta weigh carry-on bags?", "Delta's carry-on page gives size limits, not a general weight limit for domestic flights. You must be able to lift the bag into the overhead bin."))
+    elif me == "f9":
+        name, title, yt = "Frontier", "Frontier Personal Item Size, Carry-On and Bag Rules (2027)", "Frontier Personal Item Size: 18 x 14 x 8 in (2027 Guide)"
+        yd = "Frontier includes 1 free personal item up to 18 x 14 x 8 inches and 35 lb. Carry-ons (24 x 16 x 10 in) cost extra. Sizes, weights and fees explained."
+        quick = "Every Frontier fare includes <strong>1 free personal item up to 18 x 14 x 8 inches and 35 lb</strong>, including handles, wheels and straps. It must fit under the seat. A <strong>carry-on bag (up to 24 x 16 x 10 inches, 35 lb) costs extra</strong> unless it comes with your bundle or Elite status, and it is cheapest when you add it at booking. Frontier checks personal item size at boarding."
+        table = TABLE(["Item", "Maximum size", "Weight", "Included?"], [
+            ["Personal item", "18 x 14 x 8 in", "35 lb", "Yes, on every fare"],
+            ["Carry-on bag", "24 x 16 x 10 in", "35 lb", "Paid, or with Economy, Premium or Business bundle"],
+            ["Checked bag", "62 linear in", "40 lb", "Paid, or with Business bundle or Elite Platinum/Diamond"]])
+        what = UL(["A purse or small backpack", "A laptop bag", "Any bag within 18 x 14 x 8 inches that fits under the seat"])
+        extra = UL(["Coats", "Canes and crutches", "Portable oxygen concentrators and respiratory devices", "Assistive devices"])
+        extra_intro = "Frontier says these items are exempt from carry-on charges:"
+        src = SRC("https://www.flyfrontier.com/travel/travel-info/bag-options/", "Frontier bag options page")
+        faqs = (QA("What is the Frontier personal item size?", "18 x 14 x 8 inches including handles, wheels and straps, up to 35 lb. One is included with every ticket.")
+              + QA("Is a carry-on free on Frontier?", "No. A carry-on (up to 24 x 16 x 10 inches) is a paid add-on unless your bundle or Elite tier includes it. Prices vary by route and date and are lowest at booking.")
+              + QA("Does Frontier check personal item size?", "Yes. Frontier says the size of your personal item is checked during boarding, and larger items are charged.")
+              + QA("Which Frontier bundles include a carry-on?", "The Economy, Premium and Business bundles include a carry-on bag, according to Frontier's bag options page."))
     else:
         name, title, yt = "JetBlue", "JetBlue Personal Item Size and Carry-On Rules (2027)", "JetBlue Personal Item Size: 17 x 13 x 8 in (2027 Guide)"
         yd = "JetBlue personal items can be up to 17 x 13 x 8 inches; carry-ons up to 22 x 14 x 9 inches with no weight limit. What fits and packing tips."
@@ -75,18 +93,46 @@ def build(me):
       + H("Items That Do Not Count Toward Your Allowance", 2) + P(extra_intro) + extra
       + H("Tips to Avoid Gate Check Fees", 2) + COMMON_TIPS
       + H("Bags That Fit These Limits", 2)
-      + P("Most standard US carry-on suitcases are built to 22 x 14 x 9 inches. For a one-bag setup, compare options in our " + L("nobl-luggage-review", "NOBL luggage review") + " and " + L("nobl-travel-vs-samsonite-durability-features-price-compared", "NOBL vs Samsonite comparison") + ". Flying another airline too? See our " + others(me) + " guides.")
+      + P("Most standard US carry-on suitcases are built to 22 x 14 x 9 inches. For a one-bag setup, compare options in our " + L("nobl-luggage-review", "NOBL luggage review") + " and " + L("nobl-travel-vs-samsonite-durability-features-price-compared", "NOBL vs Samsonite comparison") + ". Flying another airline too? See our " + others(me) + ".")
       + H("FAQs", 2) + faqs
       + H("Final Thoughts", 2)
       + P(f"Stick to the published sizes, measure your bag packed, and keep essentials in your personal item. That way you avoid surprise fees at the gate and get on board faster on {name}."))
     return title, yt, yd, body
 
+def hub():
+    rows=[["American Airlines", "18 x 14 x 8 in (45 x 35 x 20 cm)", "22 x 14 x 9 in", "Yes", L(SLUGS["aa"], "Guide")],
+          ["Delta", "No fixed size (must fit under seat)", "22 x 14 x 9 in (45 linear in)", "Yes", L(SLUGS["dl"], "Guide")],
+          ["JetBlue", "17 x 13 x 8 in", "22 x 14 x 9 in", "Yes, all fares", L(SLUGS["b6"], "Guide")],
+          ["Frontier", "18 x 14 x 8 in, 35 lb", "24 x 16 x 10 in, 35 lb", "No, paid add-on", L(SLUGS["f9"], "Guide")]]
+    quick=("Most US airlines allow a personal item of about <strong>17 to 18 x 13 to 14 x 8 inches</strong> that fits under the seat. "
+           "The smallest published limit in this chart is JetBlue at <strong>17 x 13 x 8 inches</strong>, so a bag that size fits all four airlines. "
+           "Standard carry-ons are <strong>22 x 14 x 9 inches</strong>; Frontier allows a larger 24 x 16 x 10 inch carry-on but charges for it.")
+    body=(P("Personal item and carry-on limits differ from airline to airline, and a bag that passes on one flight can be charged on the next. This chart compares the published limits of major US airlines, taken from each airline's own baggage page (checked December 2026). Always check your booking before you fly.")
+      + BOX.format(quick)
+      + H("Personal Item and Carry-On Size Chart", 2)
+      + TABLE(["Airline", "Personal item", "Carry-on", "Carry-on included?", "Details"], rows)
+      + H("What Size Personal Item Fits Every Airline?", 2)
+      + P("If you fly several airlines, pack to the smallest limit. A soft bag of 17 x 13 x 8 inches or less meets every published limit in this chart and squeezes under most seats even on Delta, which sets no fixed size.")
+      + H("How to Measure Your Bag", 2) + COMMON_TIPS
+      + H("Bags Worth a Look", 2)
+      + P("For a carry-on built to the standard 22 x 14 x 9 inch size, see our " + L("nobl-luggage-review", "NOBL luggage review") + " and " + L("nobl-travel-vs-samsonite-durability-features-price-compared", "NOBL vs Samsonite comparison") + ". Booking a stay too? Read our " + L("hotels-com-vs-booking-com-the-complete-2027-comparison", "Hotels.com vs Booking.com comparison") + ".")
+      + H("FAQs", 2)
+      + QA("What is the standard personal item size?", "There is no single standard. Among the airlines in this chart, published limits range from 17 x 13 x 8 inches (JetBlue) to 18 x 14 x 8 inches (American and Frontier).")
+      + QA("What is the standard carry-on size in the US?", "22 x 14 x 9 inches including wheels and handles is the limit at American, Delta and JetBlue. Frontier allows 24 x 16 x 10 inches for a fee.")
+      + QA("Which airlines charge for a carry-on?", "In this chart, Frontier charges for a carry-on unless your bundle or Elite status includes it. American, Delta and JetBlue include one carry-on and one personal item.")
+      + QA("Is a backpack a personal item?", "Yes, if it fits the airline's personal item size and goes under the seat. Larger backpacks count as a carry-on.")
+      + H("Final Thoughts", 2)
+      + P("Pack to the smallest limit you will face, measure your bag when it is full, and add a paid carry-on at booking if your airline charges for one. That keeps gate fees off your trip."))
+    return ("Personal Item Size by Airline: 2027 Comparison Chart", "Personal Item Size by Airline: 2027 Chart (US Airlines)",
+            "Personal item and carry-on size limits for American, Delta, JetBlue and Frontier in one chart, from each airline's own baggage page. Pack to fit all.", body)
+
 if __name__ == "__main__":
     s, b = wp_session()
-    for me in ("aa", "dl", "b6"):
-        title, yt, yd, body = build(me)
+    which = sys.argv[1:] or ["aa", "dl", "b6", "f9", "hub"]
+    for me in which:
+        title, yt, yd, body = hub() if me == "hub" else build(me)
         assert len(yt) <= 60, (yt, len(yt))
-        slug = SLUGS[me]
+        slug = HUB if me == "hub" else SLUGS[me]
         ex = s.get(f"{b}/wp-json/wp/v2/posts", params={"slug": slug, "status": "any", "context": "edit"}).json()
         data = {"title": title, "slug": slug, "content": body, "status": "publish", "categories": [12], "author": 2,
                 "excerpt": "Size limits, what counts and what's free."}
