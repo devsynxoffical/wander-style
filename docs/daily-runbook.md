@@ -61,3 +61,6 @@ Topic queue (work top down, skip anything already published):
 - Dunelm store: link to /dunelm-sale-dates/ and fix "About Dunelm" grammar. NOBL store: link to /nobl-luggage-review/.
 - MandM Direct coupon store (/coupon-store/mandmdirect/): clicks fell 14 to 4 and position 31 to 38 (4-13 Dec vs 15-24 Dec). Remove expired codes, add current ones, add 150+ words (delivery, returns, student discount) and link to the MandM review. Same for the Paula's Choice store (124 imp, position 59).
 - Earlier list: MetForm noindex, Facebook link, category H1, Elementor add-ons, Delay JS test, Hostinger CDN, GA4, Bing Webmaster Tools.
+
+## Image source status (2026-12-28)
+Porter Metrics `creative.generate` returned NO_BALANCE after 9 images on 2026-12-28. Until the client tops up Porter credits or approves another source, new posts reuse suitable images already in the WordPress media library. Never Higgsfield.

@@ -1,4 +1,5 @@
-"""2026-12-27: airline carry-on and personal item size guides. Facts from the airlines' own baggage pages (fetched 2026-12-27)."""
+"""WARNING: re-running overwrites post content and removes placed images; patch live content instead.
+2026-12-27: airline carry-on and personal item size guides. Facts from the airlines' own baggage pages (fetched 2026-12-27)."""
 import sys, os
 sys.path.insert(0, os.path.dirname(__file__))
 from common import wp_session
@@ -59,8 +60,8 @@ def build(me):
         quick = "Every Frontier fare includes <strong>1 free personal item up to 18 x 14 x 8 inches and 35 lb</strong>, including handles, wheels and straps. It must fit under the seat. A <strong>carry-on bag (up to 24 x 16 x 10 inches, 35 lb) costs extra</strong> unless it comes with your bundle or Elite status, and it is cheapest when you add it at booking. Frontier checks personal item size at boarding."
         table = TABLE(["Item", "Maximum size", "Weight", "Included?"], [
             ["Personal item", "18 x 14 x 8 in", "35 lb", "Yes, on every fare"],
-            ["Carry-on bag", "24 x 16 x 10 in", "35 lb", "Paid, or with Economy, Premium or Business bundle"],
-            ["Checked bag", "62 linear in", "40 lb", "Paid, or with Business bundle or Elite Platinum/Diamond"]])
+            ["Carry-on bag", "24 x 16 x 10 in", "35 lb", "Paid, or in a bundle"],
+            ["Checked bag", "62 linear in", "40 lb", "Paid, or in some bundles"]])
         what = UL(["A purse or small backpack", "A laptop bag", "Any bag within 18 x 14 x 8 inches that fits under the seat"])
         extra = UL(["Coats", "Canes and crutches", "Portable oxygen concentrators and respiratory devices", "Assistive devices"])
         extra_intro = "Frontier says these items are exempt from carry-on charges:"
