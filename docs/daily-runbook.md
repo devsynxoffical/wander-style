@@ -64,3 +64,6 @@ Topic queue (work top down, skip anything already published):
 
 ## Image source status (2026-12-28)
 Porter Metrics `creative.generate` returned NO_BALANCE after 9 images on 2026-12-28. Until the client tops up Porter credits or approves another source, new posts reuse suitable images already in the WordPress media library. Never Higgsfield.
+
+## Source-accessible topic queue (added 2026-12-30)
+Official sources reachable from this environment: GOV.UK (www.gov.uk, content API at /api/content/<slug>), the US airline sites already used (aa.com, delta.com, jetblue.com, flyfrontier.com). Next: UK school holiday planning is council-level (skip); GOV.UK topics with travel demand: Global Health Insurance Card (GHIC), EU Entry/Exit System and ETIAS guidance for UK travellers, driving abroad and IDPs, UK minimum wage and holiday entitlement 2027 (statutory leave calculator), child passport.
