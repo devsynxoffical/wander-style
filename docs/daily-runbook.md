@@ -67,3 +67,10 @@ Porter Metrics `creative.generate` returned NO_BALANCE after 9 images on 2026-12
 
 ## Source-accessible topic queue (added 2026-12-30)
 Official sources reachable from this environment: GOV.UK (www.gov.uk, content API at /api/content/<slug>), the US airline sites already used (aa.com, delta.com, jetblue.com, flyfrontier.com). Next: UK school holiday planning is council-level (skip); GOV.UK topics with travel demand: Global Health Insurance Card (GHIC), EU Entry/Exit System and ETIAS guidance for UK travellers, driving abroad and IDPs, UK minimum wage and holiday entitlement 2027 (statutory leave calculator), child passport.
+
+## Image rules (from 2027-01-01, user instruction, mandatory)
+1. One image, one post. Never reuse a media library image on another post (featured or in-content). Call add_images.assert_unique(s, b, mid, pid) before assigning. If no generator has credits, publish the post text and flag the images as pending; do not borrow another post's image.
+2. Every upload is WebP (add_images.upload converts automatically; max width 1600, quality 82).
+3. Filename, media title and alt text must describe that post's topic (no Gemini_Generated_Image_*, no other post's names).
+4. Image sources: Porter creative.generate (credits renew monthly); never Higgsfield directly. Vercel AI Gateway needs a card on file (403); vidIQ has too few credits.
+5. After image work, run the reuse audit (fix_images_2027_01_01.audit) and expect zero reused media and zero JPEG/PNG in posts.

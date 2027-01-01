@@ -32,16 +32,29 @@ def search(q, n=6, orientation="landscape"):
              "photographer": p["photographer"], "w": p["width"], "h": p["height"], "alt": p.get("alt", "")}
             for p in r.json().get("photos", [])]
 
-def fetch_jpeg(url, width=1200):
+def fetch_jpeg(url, width=1600):
+    """Kept for old callers: now returns WebP bytes (rule since 2027-01-01: every upload is WebP)."""
     im = Image.open(io.BytesIO(requests.get(url, timeout=60).content)).convert("RGB")
     if im.width > width:
         im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
-    buf = io.BytesIO(); im.save(buf, "JPEG", quality=82, optimize=True, progressive=True)
+    buf = io.BytesIO(); im.save(buf, "WEBP", quality=82, method=6)
     return buf.getvalue(), im.size
 
+def assert_unique(s, b, mid, pid):
+    """Rule since 2027-01-01: one image, one post. Refuse media already used by any other post."""
+    for pg in range(1, 5):
+        r = s.get(f"{b}/wp-json/wp/v2/posts", params={"per_page": 100, "page": pg, "context": "edit", "_fields": "id,featured_media,content"})
+        if r.status_code != 200 or not r.json(): break
+        for p in r.json():
+            if p["id"] != pid and (p["featured_media"] == mid or f"wp-image-{mid}" in p["content"]["raw"]):
+                raise ValueError(f"media {mid} already used by post {p['id']}: generate a new image, never reuse")
+
 def upload(s, b, data, filename, alt, caption, title):
+    if data[:4] != b"RIFF":  # not WebP yet: convert
+        im = Image.open(io.BytesIO(data)).convert("RGB"); buf = io.BytesIO(); im.save(buf, "WEBP", quality=82, method=6); data = buf.getvalue()
+    filename = re.sub(r"\.(jpe?g|png|webp)$", "", filename, flags=re.I) + ".webp"
     r = s.post(f"{b}/wp-json/wp/v2/media", data=data, timeout=120,
-               headers={"Content-Disposition": f'attachment; filename="{filename}"', "Content-Type": "image/jpeg"})
+               headers={"Content-Disposition": f'attachment; filename="{filename}"', "Content-Type": "image/webp"})
     r.raise_for_status(); m = r.json()
     s.post(f"{b}/wp-json/wp/v2/media/{m['id']}", json={"alt_text": alt, "caption": caption, "title": title}, timeout=60)
     return m["id"], m["source_url"]
